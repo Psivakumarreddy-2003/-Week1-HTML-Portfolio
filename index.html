@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of an aspiring Python and AI/ML developer.">
+  <title>My Personal Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; color: #1f2937; background: #f3f6fb; }
+    header { background: #172554; color: white; text-align: center; padding: 42px 18px; }
+    header h1 { font-size: 2rem; margin-bottom: 8px; }
+    nav { background: #1d4ed8; padding: 13px; text-align: center; position: sticky; top: 0; }
+    nav a { color: white; text-decoration: none; margin: 0 14px; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    main { max-width: 1050px; margin: auto; }
+    section { padding: 38px 24px; }
+    h2 { color: #1e40af; margin-bottom: 16px; font-size: 1.6rem; }
+    .about { text-align: center; }
+    .profile { width: 126px; height: 126px; border-radius: 50%; object-fit: cover; border: 4px solid white; box-shadow: 0 2px 12px #cbd5e1; margin-bottom: 12px; }
+    .about p { max-width: 760px; margin: auto; }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; }
+    .skills li { background: white; border: 1px solid #dbeafe; border-radius: 20px; padding: 8px 15px; }
+    .projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 3px 12px #dbe2ee; }
+    .card img { display: block; width: 100%; height: 145px; object-fit: cover; }
+    .card-content { padding: 17px; }
+    .card h3 { color: #172554; margin-bottom: 7px; }
+    form { max-width: 600px; background: white; padding: 22px; border-radius: 12px; box-shadow: 0 3px 12px #dbe2ee; }
+    label { display: block; font-weight: bold; margin: 10px 0 5px; }
+    input, textarea { width: 100%; padding: 11px; border: 1px solid #cbd5e1; border-radius: 6px; font: inherit; }
+    button { margin-top: 14px; padding: 11px 20px; background: #1d4ed8; color: white; border: 0; border-radius: 6px; font-weight: bold; cursor: pointer; }
+    button:hover { background: #1e40af; }
+    footer { text-align: center; color: white; background: #172554; padding: 20px; margin-top: 20px; }
+    @media (max-width: 700px) { .projects { grid-template-columns: 1fr; } nav a { display: inline-block; margin: 5px 8px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Personal Portfolio</h1>
+    <p>Aspiring Python and AI/ML Developer</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about" class="about">
+      <img class="profile" src="https://placehold.co/300x300/1e40af/ffffff?text=Profile"
+           alt="Illustrative profile placeholder">
+      <h2>About Me</h2>
+      <p>Hello! I am an aspiring Python and AI/ML Developer interested in building useful software and learning modern technologies. I enjoy programming, solving problems, and creating practical web applications. This portfolio presents my skills and selected projects.</p>
+    </section>
+
+    <section id="skills">
+      <h2>My Skills</h2>
+      <ul class="skills">
+        <li>Python</li><li>HTML</li><li>CSS</li><li>SQL / MySQL</li>
+        <li>Django</li><li>REST APIs</li><li>Machine Learning Basics</li><li>Git &amp; GitHub</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="projects">
+        <article class="card">
+          <img src="https://placehold.co/600x260/1d4ed8/ffffff?text=HireTrack" alt="HireTrack project banner">
+          <div class="card-content"><h3>HireTrack</h3><p>A job application management system built with Python, Django, and Django REST Framework. It supports job listings and application workflows.</p></div>
+        </article>
+        <article class="card">
+          <img src="https://placehold.co/600x260/0e7490/ffffff?text=SkillBridge" alt="SkillBridge project banner">
+          <div class="card-content"><h3>SkillBridge</h3><p>A Django-based web application designed to present skills and learning opportunities through a structured user experience.</p></div>
+        </article>
+        <article class="card">
+          <img src="https://placehold.co/600x260/15803d/ffffff?text=GrainGuard+Lite" alt="GrainGuard Lite project banner">
+          <div class="card-content"><h3>GrainGuard Lite</h3><p>An IoT-based warehouse grain monitoring concept that uses environmental sensors to help identify conditions that may lead to grain spoilage.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="get">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <p style="margin-top:10px;font-size:.9rem;color:#64748b;">Demo form: submission is not connected to an email service or database.</p>
+    </section>
+  </main>
+
+  <footer><p>&copy; 2026 My Personal Portfolio. All Rights Reserved.</p></footer>
+</body>
+</html>
