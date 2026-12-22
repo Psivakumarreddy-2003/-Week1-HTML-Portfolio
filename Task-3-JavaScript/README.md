@@ -1,23 +1,42 @@
-# Week 2 – Style It with CSS
+# Week 3 – JavaScript Interactivity
 
-Resume-based responsive portfolio for Pichala Siva Kumar Reddy.
+**Project:** Interactive Resume-Based Portfolio  
+**Developer:** Pichala Siva Kumar Reddy
 
-## Files
-- `index.html` – semantic portfolio page
-- `style.css` – colors, typography, spacing, hover effects, CSS Grid and responsive media queries
-- `assets/profile-photo.webp` – profile photo displayed in the circular hero image
+## Project Overview
 
-## Run the project
-1. Extract this ZIP.
-2. Open the `Week2_CSS_Portfolio_Project` folder in VS Code.
-3. Open `index.html` in Chrome, or use the Live Server extension.
-4. Resize the browser or use Chrome DevTools (`F12` → Toggle device toolbar) to test 390px and 768px widths.
+This project extends my responsive portfolio by adding interactive features using JavaScript. It demonstrates JavaScript fundamentals, including variables, functions, events, DOM manipulation and form validation.
 
-## Week 2 features
-- Inter Google Font with fallback font
-- Consistent navy/blue color palette
-- Hover effects on navigation links, buttons and project/skill cards
-- CSS Grid project cards: two columns on larger screens and one column on phone screens
-- Responsive navigation and spacing
+## JavaScript Features
 
-Google Fonts requires an internet connection. The page remains readable with the fallback font when offline.
+### 1. Dark and Light Mode
+A theme toggle button switches the portfolio between dark and light appearances using JavaScript DOM manipulation and event listeners.
+
+### 2. Contact Form Validation
+The contact form checks whether the email field is empty or contains an invalid email address. It displays suitable error messages and confirms successful validation.
+
+### 3. Back-to-Top Button
+A floating arrow appears when the user scrolls down the page. Clicking it smoothly scrolls the page back to the top.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Visual Studio Code
+- Google Chrome
+
+## Project Files
+
+- `index.html` – Portfolio structure and contact form.
+- `style.css` – Responsive design and styling for interactive elements.
+- `script.js` – Dark/light mode, email validation and back-to-top functionality.
+
+## Learning Resource
+
+[MDN – JavaScript First Steps](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/First_steps)
+
+## GitHub Repository
+
+https://github.com/Psivakumarreddy-2003/-Week1-HTML-Portfolio
+
